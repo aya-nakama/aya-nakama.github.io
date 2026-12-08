@@ -1,4 +1,4 @@
-# Aya Nakama :  Art Historian
+# Aya Nakama 仲間 絢 :  Art Historian 
 
  ** Please visit my new academic website: <https://sites.google.com/view/ayanakama/> **
 
