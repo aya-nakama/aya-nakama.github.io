@@ -3,7 +3,7 @@
  ** Please visit my new academic website: <https://sites.google.com/view/ayanakama/> **
 
 
-<img width="726" height="995" alt="Aya Nakama Visitor IAS 2026" src="https://github.com/user-attachments/assets/4346a950-1f7d-48a3-a9bb-cd9c335ba27d" />
+<img width="500" alt="Aya Nakama Visitor IAS 2026" src="https://github.com/user-attachments/assets/4346a950-1f7d-48a3-a9bb-cd9c335ba27d" />
 
 
 
