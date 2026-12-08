@@ -1,4 +1,4 @@
-# Aya Nakama 仲間 絢 :  Art Historian 
+# Aya Nakama 仲間 絢 :  Art Historian, Kyoto University 京都大学
 
  ** Please visit my new academic website: <https://sites.google.com/view/ayanakama/> **
 
